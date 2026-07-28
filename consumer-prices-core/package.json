@@ -18,7 +18,7 @@
   "dependencies": {
     "@fastify/cors": "^11.2.0",
     "dotenv": "^16.4.5",
-    "exa-js": "^1.7.0",
+    "exa-js": "^2.16.3",
     "fastify": "^5.8.5",
     "js-yaml": "^4.3.0",
     "jsdom": "^25.0.1",
